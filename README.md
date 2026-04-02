@@ -9,6 +9,7 @@ This project uses **Machine Learning algorithms** to evaluate financial and pers
 ## 📌 Features
 
 * 📊 **Applicant Data Analysis**
+
 0   Applicant_ID        
 1   Applicant_Income    
 2   Coapplicant_Income  
